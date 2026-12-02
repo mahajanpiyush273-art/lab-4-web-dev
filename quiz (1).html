@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lab 4 Quiz</title>
+  <link rel="stylesheet" href="quiz.css">
+</head>
+
+<body>
+  <main class="card">
+    <section id="startScreen">
+      <span class="badge">Lab 4 Quiz</span>
+      <h1>Web &amp; JS Quiz</h1>
+      <p class="subtitle">6 quick questions on HTML, CSS, and JavaScript</p>
+
+      <ul class="rules">
+        <li>Type your answer and press <strong>Submit</strong> or <strong>Enter</strong>.</li>
+        <li>Wrong answer? You will get the right answer and a hint.</li>
+      </ul>
+
+      <p class="best" id="best" hidden></p>
+
+      <button type="button" class="btn-primary" id="startBtn">Start Quiz</button>
+    </section>
+
+    <section id="quizScreen" hidden>
+      <div class="quiz-header">
+        <span id="progressText">Question 1 of 6</span>
+        <span id="liveScore">Score: 0</span>
+      </div>
+
+      <div class="progress-bar" aria-hidden="true">
+        <div class="progress-fill" id="progressFill"></div>
+      </div>
+
+      <h2 class="question" id="questionText"></h2>
+
+      <form id="answerForm" class="answer-form">
+        <label class="sr-only" for="answerInput">Your answer</label>
+        <input
+          type="text"
+          id="answerInput"
+          placeholder="Type your answer..."
+          autocomplete="off"
+          required
+        >
+        <button type="submit" class="btn-primary" id="submitBtn">Submit</button>
+      </form>
+
+      <p class="feedback" id="feedback" aria-live="polite" hidden></p>
+
+      <button type="button" class="btn-secondary" id="nextBtn" hidden>Next Question</button>
+    </section>
+
+    <section id="resultScreen" hidden>
+      <span class="badge">Quiz Complete</span>
+      <h2>Your Final Score</h2>
+      <p class="final-score" id="finalScore">0 / 6</p>
+      <p class="result-message" id="resultMessage"></p>
+      <p class="best" id="highScoreStatus"></p>
+      <button type="button" class="btn-primary" id="restartBtn">Play Again</button>
+    </section>
+  </main>
+
+  <script src="quiz.js"></script>
+</body>
+
+</html>
